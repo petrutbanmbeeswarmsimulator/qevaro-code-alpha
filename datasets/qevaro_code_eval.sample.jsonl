@@ -1,0 +1,2 @@
+{"instruction":"Scrie o funcție Python care inversează un șir de caractere.","input":"Include type hints.","output":"```python\ndef inverseaza(text: str) -> str:\n    return text[::-1]\n```"}
+{"instruction":"Explain the bug in this loop.","input":"for i in range(len(items) + 1):\n    print(items[i])","output":"The loop reaches index `len(items)`, which is outside the list. Use:\n```python\nfor i in range(len(items)):\n    print(items[i])\n```\nOr, more directly, iterate over `items`."}

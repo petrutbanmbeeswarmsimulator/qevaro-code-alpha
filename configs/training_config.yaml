@@ -1,0 +1,33 @@
+project_name: qevaro-code-alpha
+base_model: unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit
+# Free Colab fallback: unsloth/Qwen2.5-Coder-1.5B-Instruct-bnb-4bit
+official_base_model: Qwen/Qwen2.5-Coder-7B-Instruct
+train_file: datasets/qevaro_code_train.sample.jsonl
+eval_file: datasets/qevaro_code_eval.sample.jsonl
+output_dir: outputs/qevaro-code-alpha-lora
+max_seq_length: 2048
+load_in_4bit: true
+lora:
+  r: 16
+  lora_alpha: 16
+  lora_dropout: 0
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+training:
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0002
+  num_train_epochs: 1
+  warmup_ratio: 0.03
+  logging_steps: 5
+  save_steps: 50
+  eval_steps: 50
+  seed: 3407
+

@@ -1,0 +1,11 @@
+# Colab installs may select a recent compatible Unsloth/PyTorch stack automatically.
+unsloth
+transformers>=4.45
+trl>=0.12
+peft>=0.13
+datasets>=3.0
+accelerate>=1.0
+bitsandbytes>=0.44
+PyYAML>=6.0
+sentencepiece>=0.2
+

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.ipynb_checkpoints/
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+adapter_output/
+merged_model/
+
